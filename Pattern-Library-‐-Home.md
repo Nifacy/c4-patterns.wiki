@@ -5,5 +5,5 @@
 
 ## Table of Contents
 
-- [Pattern Creation - создание архитектурных паттернов](./Pattern%20Creation.md)
-- [Parameters - описание параметров паттерна](./Parameters.md)
+- [[Pattern Creation - создание архитектурных паттернов|Pattern-Library-‐-Pattern-Creation]]
+- [[Parameters - описание параметров паттерна|Pattern-Library-‐-Parameters]]
