@@ -24,8 +24,8 @@ C4 DSL Patterns расширяет синтаксис Structurizr DSL новой
 
 ## Table of Contents
 
-- [User Guide - краткое руководство по использованию](./User%20Guide.md)
-- [Pattern Library - библиотека для создания архитектурных шаблонов](./Pattern%20Library/Home.md)
-- [Pattern Syntax - использование паттернов в DSL моделях](./Pattern%20Syntax.md)
-- [Pattern Syntax Plugin - плагин для расширения синтаксиса Structurizr DSL](./Pattern%20Syntax%20Plugin.md)
-- [VS Code Extension - расширение VS Code для работы с паттернами](./VS%20Code%20Extension.md)
+- [[User Guide - краткое руководство по использованию|User-Guide]]
+- [[Pattern Library - библиотека для создания архитектурных шаблонов|Pattern-Library-‐-Home]]
+- [[Pattern Syntax - использование паттернов в DSL моделях|Pattern-Syntax]]
+- [[Pattern Syntax Plugin - плагин для расширения синтаксиса Structurizr DSL|Pattern-Syntax-Plugin]]
+- [[VS Code Extension - расширение VS Code для работы с паттернами|VS-Code-Extension]]
