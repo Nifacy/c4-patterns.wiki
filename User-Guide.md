@@ -59,8 +59,6 @@ public class MyPattern extends Pattern<MyPattern.Arguments> {
 }
 ```
 
----
-
 ## Подготовка workspace
 
 Создайте директорию `workspace/` со следующей структурой:
@@ -73,7 +71,7 @@ workspace/
 
 Соберите ваш шаблон в `.jar` и скопируйте его в `workspace/plugins`.
 
-Также добавьте JAR архив `pattern-lib.jar`, который представляет упакованную библиотеку `pattern-lib`.
+Также добавьте JAR архив `pattern-lib.jar` из [релиза](#), который представляет упакованную библиотеку `pattern-lib`.
 В итоге структура будет:
 
 ```
