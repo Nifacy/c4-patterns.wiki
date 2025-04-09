@@ -71,7 +71,7 @@ workspace/
 
 Соберите ваш шаблон в `.jar` и скопируйте его в `workspace/plugins`.
 
-Также добавьте JAR архив `pattern-lib.jar` из [релиза](#), который представляет упакованную библиотеку `pattern-lib`.
+Также добавьте JAR архив `pattern-lib.jar` из [релиза](https://github.com/Nifacy/c4-patterns/releases), который представляет упакованную библиотеку `pattern-lib`.
 В итоге структура будет:
 
 ```
