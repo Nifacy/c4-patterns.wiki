@@ -16,7 +16,7 @@
 1. **Скачайте VSIX-файл** расширения из [релизов](https://github.com/Nifacy/c4-patterns/releases);
 2. **Установите расширение** в VS Code:  
    [Инструкция по установке VSIX](https://code.visualstudio.com/docs/editor/extension-marketplace#_install-from-a-vsix);
-3. **Скачайте `Pattern Lens`** из [релизов](https://github.com/Nifacy/c4-patterns/releases);
+3. **Скачайте `Pattern Lens`** из [последнего релиза](https://github.com/Nifacy/c4-patterns/releases/latest);
 4. Укажите путь к JAR архиву Pattern Lens в настройках VS Code:
 
 ```json
