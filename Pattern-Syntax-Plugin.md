@@ -14,7 +14,7 @@
 Для его подключения достаточно:
 
 1. Скачать `aspectjweaver` версии [`1.9.24`](https://mvnrepository.com/artifact/org.aspectj/aspectjweaver/1.9.24).
-   Полный список поддерживаемых версий `aspectjweaver` перечислен на [заглавной странице проекта](https://github.com/Nifacy/c4-patterns/blob/main/readme.md).
+   Полный список поддерживаемых версий `aspectjweaver` перечислен на [[ заглавной странице проекта | Home#Требования ]].
 2. Скачать предварительно собранный JAR-файл Lite версии плагина.
 3. Указать `aspectjweaver` в качестве Java Agent и добавить Lite версию плагина в classpath при запуске
    вашего приложения, использующего Structurizr DSL.
