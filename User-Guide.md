@@ -103,7 +103,8 @@ workspace "Layered architecture" {
 
 1. Скачайте:
    - [`structurizr-lite`](https://github.com/structurizr/lite)
-   - `pattern-syntax-plugin.jar`
+   - [`aspectjweaver`](https://mvnrepository.com/artifact/org.aspectj/aspectjweaver)
+   - [`pattern-syntax-plugin-*-lite.jar`](https://github.com/Nifacy/c4-patterns/releases/latest)
 
 2. Запустите:
 
